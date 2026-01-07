@@ -53,7 +53,7 @@ and refined for internship / OJT portfolio use.
 javac -d out src/*.java
 
 ---
-Author
 
-Alyssa Nicole Batucan
+## Author
+**Alyssa Nicole Batucan**  
 BS Information Technology – MSU-IIT
