@@ -51,9 +51,6 @@ and refined for internship / OJT portfolio use.
 ### Compile
 ```bash
 javac -d out src/*.java
+java -cp out Main
 
 ---
-
-## Author
-**Alyssa Nicole Batucan**  
-BS Information Technology – MSU-IIT
